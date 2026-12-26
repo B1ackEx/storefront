@@ -6,8 +6,8 @@ Kadak is an original tea brand for Lahore. This project is its online store and 
 - **Logo:** a chai cup seen from above (SVG in the header)
 - **Slogan:** Strong tea. No shortcuts.
 - **Target customer:** office teams and chai-loving homes in Lahore who want a proper cup without a trip to the dhaba
-- **Live site:** https://YOUR-USERNAME.github.io/storefront/
-- **Repository:** https://github.com/YOUR-USERNAME/storefront
+- **Live site:** https://b1ackex.github.io/storefront/
+- **Repository:** https://github.com/b1ackex/storefront
 
 ## Store (`index.html`)
 
